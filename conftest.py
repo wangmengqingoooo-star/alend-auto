@@ -1,5 +1,6 @@
 import pytest
 from appium import webdriver
+from appium.options.android import UiAutomator2Options
 
 from util import yaml_util
 
@@ -20,12 +21,21 @@ appium_url = 'http://localhost:4723'
 
 @pytest.fixture(scope="module")
 def driver():
-    # 配置Appium的desired capabilities
-    # 初始化Appium的driver
-    driver = webdriver.Remote(appium_url, desired_caps)
-    driver.implicitly_wait(10)  # 设置隐式等待时间
-    yield driver  # 将driver对象传递给测试函数
-    driver.quit()  # 测试完成后退出driver
+    options = UiAutomator2Options()
+    options.platform_name = 'Android'
+    options.platform_version = '12'
+    options.device_name = 'CPH2471'
+    options.app_package = app_package
+    options.app_activity = app_activity
+    options.no_reset = True
+
+    # 确保使用完整URL
+    # appium_url = 'http://localhost:4723/wd/hub'
+
+    driver = webdriver.Remote(appium_url, options=options)
+    driver.implicitly_wait(10)
+    yield driver
+    driver.quit()
 
 
 @pytest.fixture(scope="module")
