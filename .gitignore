@@ -3,5 +3,5 @@
 __pycache__/
 *.pyc
 *.pyo
-./test-results/**
-./test-report/**
+test-results
+test-report
