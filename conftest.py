@@ -8,29 +8,30 @@ app_package = 'com.finshell.fin1'
 app_activity = 'com.finshell.fin.activity.MainActivity'
 desired_caps = {
     "platformName": "Android",
-    "platformVersion": "12",
-    "appium:deviceName": "CPH2471",
+    "platformVersion": "15",
+    "appium:deviceName": "CPH2521",
     "appium:automationName": "UiAutomator2",
     "appium:appPackage": app_package,
     "appium:appActivity": app_activity,
     "appium:noReset": True
 }
 
-appium_url = 'http://localhost:4723'
+# appium_url = 'http://localhost:4723'
 
 
 @pytest.fixture(scope="module")
 def driver():
     options = UiAutomator2Options()
     options.platform_name = 'Android'
-    options.platform_version = '12'
-    options.device_name = 'CPH2471'
+    options.platform_version = '15'
+    options.device_name = 'CPH2521'
     options.app_package = app_package
     options.app_activity = app_activity
     options.no_reset = True
+    options.ignore_hidden_api_policy_error = True
 
     # 确保使用完整URL
-    # appium_url = 'http://localhost:4723/wd/hub'
+    appium_url = 'http://localhost:4723'
 
     driver = webdriver.Remote(appium_url, options=options)
     driver.implicitly_wait(10)

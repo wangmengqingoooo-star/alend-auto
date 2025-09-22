@@ -1,0 +1,67 @@
+授信流程，xpath路径
+
+第一页
+
+Desired Loan Amount输入框xpath
+//*[@id="loanAmount_number_input"]
+输入数据：10000
+
+First Name输入框xpath
+//*[@id="firstName"]
+输入数据：sun
+
+Last Name输入框xpath
+//*[@id="lastName"]
+输入数据：sun
+
+Gender单选框xpath
+男：//*[@id="root"]/div/div/div[5]/div/div/div[4]/div[2]/div/div[1]
+女：//*[@id="root"]/div/div/div[5]/div/div/div[4]/div[2]/div/div[2]
+默认选择男
+
+Date of Birth xpath
+//*[@id="root"]/div/div/div[5]/div/div/div[5]/div[2]/div/div[2]
+直接点击
+
+Confirm xpath
+/html/body/div[5]/div[2]/button
+点击完Date of Birth xpath然后出现Confirm xpath，直接点击Confirm xpath
+
+PAN Number xpath
+//*[@id="panCardNum"]
+输入：qwert1234q
+
+Net Monthly Income xpath
+//*[@id="incomeMonth_number_input"]
+输入：15000
+
+Email Address xpath
+//*[@id="email"]
+输入：testemail.com
+
+Next xpath
+//*[@id="root"]/div/div/div[6]/div[1]
+直接点击
+
+第二页
+
+Pin Code xpath
+//*[@id="pinCode_number_input"]
+输入：110011
+
+Employment Type xpath
+//*[@id="employmentType"]
+直接点击
+
+Mode of Salary xpath
+//*[@id="payCode"]
+直接点击
+
+Submit xpath
+//*[@id="root"]/div/div/div[6]/div[1]
+直接点击
+
+
+
+
+

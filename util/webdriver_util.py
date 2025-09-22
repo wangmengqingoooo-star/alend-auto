@@ -117,9 +117,9 @@ def scroll_down(driver, start_x=None, start_y=None, end_x=None, end_y=None, dura
 
     # 使用更清晰的条件表达式设置默认值
     start_x = screen_width * 0.5 if start_x is None else start_x
-    start_y = screen_height * 0.8 if start_y is None else start_y  # 起始点：屏幕底部80%
+    start_y = screen_height * 0.7 if start_y is None else start_y  # 起始点：屏幕底部80%
     end_x = screen_width * 0.5 if end_x is None else end_x
-    end_y = screen_height * 0.2 if end_y is None else end_y  # 终点：屏幕顶部20%
+    end_y = screen_height * 0.3 if end_y is None else end_y  # 终点：屏幕顶部20%
 
     logger.info(
         f"执行向下滚动操作，"

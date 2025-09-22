@@ -1,16 +1,16 @@
 # 循环打开app
 loop_start_app:
   # 循环次数
-  - loop: 50
+  - loop: 10
     # 在首页的等待时间 单位秒
-    home_wait_time: 2
+    home_wait_time: 4
     # 在桌面的等待时间 单位秒
-    desktop_wait_time: 2
+    desktop_wait_time: 4
 
 
 loop_open_coupon:
   # 循环次数
-  - loop: 0
+  - loop: 10
     # 在首页的等待时间 单位秒
     home_wait_time: 1
     # 在桌面的等待时间 单位秒
@@ -19,7 +19,7 @@ loop_open_coupon:
 
 loop_switch_tabbar:
   # 循环次数
-  - loop: 50
+  - loop: 10
     # 在首页的等待时间 单位秒
     home_wait_time: 2
     # 每次切换等待时间
@@ -33,7 +33,7 @@ loop_switch_tabbar:
 
 loop_open_living_payment_page:
   # 循环次数
-  - loop: 30
+  - loop: 10
     # 查找 others最大滚动次数
     find_others_view_max_scrolls: 20
     # 生活缴费停留时间 单位秒
@@ -43,7 +43,7 @@ loop_open_living_payment_page:
 
 loop_click_h5_card:
   # 循环次数
-  - loop: 30
+  - loop: 10
     # 查找 Referrals最大滚动次数
     find_referrals_view_max_scrolls: 20
     # h5停留时间 单位秒

@@ -1,0 +1,20 @@
+home
+//android.widget.GridView[@resource-id="com.finshell.fin1:id/recyclerViewTab"]/android.view.ViewGroup[1]
+
+game
+//android.widget.GridView[@resource-id="com.finshell.fin1:id/recyclerViewTab"]/android.view.ViewGroup[2]
+
+Loans
+(//android.widget.ImageView[@resource-id="com.finshell.fin1:id/imageView"])[3]
+
+Me
+(//android.widget.ImageView[@resource-id="com.finshell.fin1:id/imageView"])[4]
+
+Settings
+//android.view.View[@resource-id="root"]/android.view.View[13]
+
+Sign Out
+//android.view.View[@resource-id="root"]/android.view.View[4]
+
+Exit
+//android.widget.TextView[@text="Exit"]
